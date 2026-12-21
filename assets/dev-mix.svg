@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 256" width="1080" height="256" role="img" aria-labelledby="title">
+<title id="title">Swaran Akupathni • Student developer • Applied AI and full-stack web</title>
+<rect width="1080" height="256" rx="24" fill="#19162a"/>
+<defs><clipPath id="edge"><rect width="1080" height="256" rx="24"/></clipPath></defs>
+<g clip-path="url(#edge)">
+<g transform="translate(906 130) rotate(-18)">
+<circle r="156" fill="#b39afa"/>
+<circle r="145" fill="#0e0c19"/>
+<circle r="62" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="68" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="74" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="80" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="86" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="92" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="98" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="104" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="110" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="116" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="122" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="128" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="134" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<circle r="140" fill="none" stroke="#39314e" stroke-width="1.6"/>
+<path d="M-139 0A139 139 0 0 1-90-106L-39-46A60 60 0 0 0-60 0ZM139 0A139 139 0 0 1 90 106L39 46A60 60 0 0 0 60 0Z" fill="#bda7ff" opacity=".16"/>
+<circle r="55" fill="#d6ff61"/><circle r="8" fill="#19162a"/>
+<path d="M-24 19Q0 49 24 19" stroke="#19162a" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-33-21h25v5a12.5 12.5 0 0 1-25 0ZM8-21h25v5a12.5 12.5 0 0 1-25 0Z" fill="#19162a"/><path d="M-10-17h20" stroke="#19162a" stroke-width="4"/>
+</g></g>
+<g font-family="Verdana,Arial,sans-serif">
+<text x="48" y="61" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="3" fill="#d6ff61">▶  @12SWARAN   /   DEV MIX   01</text>
+<text x="44" y="148" font-size="70" font-weight="bold" letter-spacing="-3" fill="#fffaf0" textLength="642" lengthAdjust="spacingAndGlyphs">Swaran Akupathni</text>
+<text x="48" y="205" font-size="25" fill="#c9b8ff">Student developer  ·  Applied AI  ·  Full-stack web</text>
+</g></svg>
