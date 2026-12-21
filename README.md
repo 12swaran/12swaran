@@ -22,27 +22,14 @@ Our team built **Zenvo** to turn multilingual store feedback into a weekly actio
 
 **Price-Worthiness** uses LangGraph to separate exact product matches from lookalikes before comparing prices across Indian retailers.
 
-## Side B　/　Web apps
+<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/b-side.svg" width="100%" alt="Side B / Web apps — pick a cover">
 
-| Project | What you can try |
-| :--- | :--- |
-| [Aurelia](https://github.com/12swaran/venlix_dummywebsite) → [Venlix CRM](https://github.com/12swaran/venlix_initialcrm) | Add a wellness experience to your bag, then follow the same visit through the CRM. |
-| [Little Study](https://github.com/12swaran/pomodoro_timer) | Pick a task, start a focus session and earn a longer break after four rounds. |
-| [Freelance Web Studio](https://github.com/12swaran/wp_final_activity) | Request a quote or book a consultation, then manage requests from the admin dashboard. |
+<p align="center"><a href="https://github.com/12swaran/venlix_dummywebsite"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/cover0.svg" width="49%" alt="Aurelia • Browse wellness experiences"></a> <a href="https://github.com/12swaran/venlix_initialcrm"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/cover1.svg" width="49%" alt="Venlix CRM • Trace visits from bag to checkout"></a></p>
 
-<details>
-<summary>More experiments & coursework</summary>
+<p align="center"><a href="https://github.com/12swaran/pomodoro_timer"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/cover2.svg" width="49%" alt="Little Study • Pomodoro timer"></a> <a href="https://github.com/12swaran/wp_final_activity"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/cover3.svg" width="49%" alt="Freelance Web Studio • Quotes and bookings"></a></p>
 
-- [T-Hub hackathon](https://github.com/12swaran/t-hub_hackathon) · Sports data matching and validation
-- [Prerequisite Learning System](https://github.com/12swaran/prerequisitelearningsystem) · Next.js project
-- [Web programming assignment](https://github.com/12swaran/assignmentwp)
+<p align="center"><a href="https://github.com/12swaran/t-hub_hackathon"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/ticket0.svg" width="32%" alt="T-Hub"></a> <a href="https://github.com/12swaran/prerequisitelearningsystem"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/ticket1.svg" width="32%" alt="Prerequisites"></a> <a href="https://github.com/12swaran/assignmentwp"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/ticket2.svg" width="32%" alt="Coursework"></a></p>
 
-</details>
+<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/console.svg" width="100%" alt="Studio mix — LangGraph, React, Next.js, Node.js, Express, SQLite and MongoDB">
 
-### In the studio
-
-`LangGraph` · `React` · `Next.js` · `Node.js` · `Express` · `SQLite` · `MongoDB`
-
----
-
-<div align="center"><sub>🕺 The demo worked on someone else’s laptop. Play it again.</sub></div>
+<a href="https://www.linkedin.com/in/swaran-akupathni-14381b401/"><img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/encore.svg" width="100%" alt="Connect with Swaran on LinkedIn"></a>
