@@ -1,30 +1,28 @@
+<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/fm.svg" width="100%" alt="12swaran FM • Swaran Akupathni • Student developer working on applied AI and full-stack web apps"/>
+
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/dev-mix.svg" alt="Swaran Akupathni • Student developer building applied AI and full-stack web projects" />
-
-[LinkedIn ↗](https://www.linkedin.com/in/swaran-akupathni-14381b401/)　/　[All repositories ↗](https://github.com/12swaran?tab=repositories)
+**[Connect on LinkedIn ↗](https://www.linkedin.com/in/swaran-akupathni-14381b401/)**　 · 　[Browse all repositories ↗](https://github.com/12swaran?tab=repositories)
 
 </div>
 
-I build tools for the moment someone looks at a pile of data and asks, *“Okay, what do I do next?”*
+I like building software that helps people make a call. Which store needs a visit? Is a factory line worth stopping? Should I buy those headphones?
 
-`LangGraph` · `React` · `Next.js` · `Node.js` · `Express` · `SQLite` · `MongoDB`
+## Side A　/　Applied AI
 
-## 💿 Side A · Featured AI projects
+[<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/track-1.svg" width="100%" alt="01 · Zenvo — Which store needs attention this week?"/>](https://github.com/12swaran/voice-for-inventory)
 
-### 01　[Zenvo](https://github.com/12swaran/voice-for-inventory) · Retail feedback
+Our team built **Zenvo** to turn multilingual store feedback into a weekly action list. Each warning links to the comments behind it, so a manager can check the evidence before acting.
 
-Which store needs attention this week? Our team built an engine that groups multilingual feedback by issue, flags unusual spikes and routes each action to an owner. Every warning points back to the feedback behind it.
+[<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/track-2.svg" width="100%" alt="02 · CAUSEN AI — What caused that defect on the line?"/>](https://github.com/12swaran/causen_ai_prototype)
 
-### 02　[CAUSEN AI](https://github.com/12swaran/causen_ai_prototype) · Manufacturing
+**CAUSEN AI** pairs inspection results with production data to investigate likely causes and estimate the cost of defects. A prototype for the NEURAX hackathon.
 
-What happens after a camera spots a defect? This hackathon prototype pairs inspection results with production data to explore likely causes and estimate the cost of a faulty batch.
+[<img src="https://raw.githubusercontent.com/12swaran/12swaran/main/assets/track-3.svg" width="100%" alt="03 · Price-Worthiness — Is the discount real, or is it a different model?"/>](https://github.com/12swaran/price_worthiness)
 
-### 03　[Price-Worthiness](https://github.com/12swaran/price_worthiness) · Shopping
+**Price-Worthiness** uses LangGraph to separate exact product matches from lookalikes before comparing prices across Indian retailers.
 
-Is that discount actually a deal? A LangGraph shopping assistant separates exact product matches from lookalikes before comparing prices.
-
-## 🎛️ Side B · Web apps
+## Side B　/　Web apps
 
 | Project | What you can try |
 | :--- | :--- |
@@ -41,6 +39,10 @@ Is that discount actually a deal? A LangGraph shopping assistant separates exact
 
 </details>
 
+### In the studio
+
+`LangGraph` · `React` · `Next.js` · `Node.js` · `Express` · `SQLite` · `MongoDB`
+
 ---
 
-<div align="center"><sub>🕺 Me when the demo works on someone else’s laptop.</sub></div>
+<div align="center"><sub>🕺 The demo worked on someone else’s laptop. Play it again.</sub></div>
